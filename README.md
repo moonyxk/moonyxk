@@ -7,7 +7,7 @@
 
 - 💬 Ask me **anything**
 
-- 📫 How to reach me **development@toastcat.dev**
+- 📫 How to reach me **development@toastcat.dev** OR **dev@service-runner.org**
 
 - ⚡ Fun fact **idk**
 
